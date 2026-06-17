@@ -27,14 +27,14 @@ The project is structured to simulate real-world student record operations like 
 
 ## 📂 Project Structure
 
-
+```
 Student Management System/
 │
 └── src/
     ├── Main.java
     ├── Student.java
     ├── StudentManager.java
-
+```
 
 
 
