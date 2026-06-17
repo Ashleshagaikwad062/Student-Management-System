@@ -39,7 +39,7 @@ Student Management System/
 
 
 ## ✨ Features
-
+```
 ✔ Add new student records
 ✔ Display all students
 ✔ Search student by ID
@@ -47,7 +47,7 @@ Student Management System/
 ✔ Delete student by ID
 ✔ Sort students by marks (descending order)
 ✔ Menu-driven execution
-
+```
 
 
 ## 🧠 Core Logic
